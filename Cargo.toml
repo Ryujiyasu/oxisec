@@ -1,0 +1,14 @@
+[workspace]
+members = [
+    "crates/oxisec-elf",
+    "crates/oxisec-monitor",
+    "crates/oxisec-engine",
+    "crates/oxisec-dashboard",
+    "crates/oxisec-cli",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"

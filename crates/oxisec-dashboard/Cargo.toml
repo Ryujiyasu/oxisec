@@ -1,0 +1,9 @@
+[package]
+name = "oxisec-dashboard"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Web dashboard for security monitoring"
+
+[dependencies]
+oxisec-engine = { path = "../oxisec-engine" }

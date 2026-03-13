@@ -1,0 +1,9 @@
+[package]
+name = "oxisec-monitor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "File system and process monitoring (inotify, procfs)"
+
+[dependencies]
+oxisec-elf = { path = "../oxisec-elf" }

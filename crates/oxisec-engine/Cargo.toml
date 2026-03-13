@@ -1,0 +1,10 @@
+[package]
+name = "oxisec-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Security analysis engine — threat detection and scoring"
+
+[dependencies]
+oxisec-elf = { path = "../oxisec-elf" }
+oxisec-monitor = { path = "../oxisec-monitor" }
